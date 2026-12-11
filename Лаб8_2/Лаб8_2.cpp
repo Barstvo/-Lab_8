@@ -28,9 +28,8 @@ int main() {
     delete[] a;
 
     a = b;
-    int l = L + 1;
     cout << "Новый массив = ";
-    for (int i = 0; i < l; i++)
+    for (int i = 0; i < L + 1; i++)
         cout << a[i] << " ";
     cout << "\n";
     delete[] a;
